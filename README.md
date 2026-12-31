@@ -75,7 +75,7 @@ python -m pip install -r requirements.txt
 python source/qa/browser.py
 ```
 
-第一条用 Node 运行逻辑测试。后两条使用 Playwright 和本机 Chrome，覆盖文件及回环入口、模拟设备、模式切换、压缩谱与 MIDI 导入，会更新预览图。真实 USB、厂商驱动及硬件延迟仍需实琴验证。
+第一条用 Node 运行逻辑测试。后两条使用 Playwright 和本机 Chrome，覆盖文件及回环入口、模拟设备、模式切换、压缩谱与 MIDI 导入，加上 `--preview` 可更新预览图。真实 USB、厂商驱动及硬件延迟仍需实琴验证。
 
 ## 常见问题与下一步
 

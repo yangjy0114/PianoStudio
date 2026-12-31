@@ -4,7 +4,7 @@ import subprocess
 import io
 import zipfile
 import sys
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 root = Path(__file__).resolve().parents[2]
 with sync_playwright() as pw:
@@ -40,7 +40,7 @@ with sync_playwright() as pw:
             page.click('#modeFollow')
             page.click('#play')
             page.wait_for_timeout(850)
-            page.screenshot(path=str(root/'docs/preview.png'))
+            if '--preview' in sys.argv: page.screenshot(path=str(root/'docs/preview.png'))
             page.click('#modeListen')
             page.click('#play')
             page.wait_for_timeout(500)
@@ -52,10 +52,10 @@ with sync_playwright() as pw:
             def upload(name, data):
                 page.set_input_files('#file', dict(name=name, mimeType="application/octet-stream", buffer=data))
             upload('scale.mscz', buf.getvalue())
-            page.wait_for_function("document.querySelector('#songTitle').textContent==='scale'")
+            expect(page.locator("#songTitle")).to_have_text("scale")
             page.wait_for_selector('#notationPaper svg .note')
             upload('key.mid', bytes.fromhex('4d546864000000060000000101e04d54726b0000000d00903c508360803c0000ff2f00'))
-            page.wait_for_function("document.querySelector('#meta').textContent.includes('MIDI')")
+            expect(page.locator("#meta")).to_contain_text("MIDI")
             page.click('#demo')
             page.wait_for_selector('#notationPaper svg .note')
             assert not errors, errors
