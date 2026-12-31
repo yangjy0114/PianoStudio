@@ -1,0 +1,17 @@
+钢琴录音 / Piano recordings
+Salamander Grand Piano V3 — Alexander Holm
+Stereo recordings of a Yamaha C5 acoustic grand piano.
+Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+https://creativecommons.org/licenses/by/3.0/
+Full license: CC-BY-3.0.txt
+
+Original project: https://archive.org/details/SalamanderGrandPianoV3
+Instrument documentation: https://sfzinstruments.github.io/pianos/salamander/
+Source (SFZ Instruments / kinwie):
+https://github.com/sfzinstruments/SalamanderGrandPiano/tree/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples
+
+This repack selects actual layers v5, v10 and v15, aligns each recorded attack,
+resamples, crops and fades long tails, transcodes to MP3 and applies key/gain
+mapping at playback. It contains no oscillator-based piano.
+The license covers the recordings, not any composition or score.
+No endorsement is implied. Individual sources/digests: sample-manifest.json.

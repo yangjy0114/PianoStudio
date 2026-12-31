@@ -1,0 +1,16 @@
+Third-party notices | 键上练习室 V3
+
+Verovio 5.5.0 — © Laurent Pugin and other contributors.
+License: GNU LGPL version 3 or later. See VEROVIO-LGPL-3.0.txt and VEROVIO-GPL-3.0.txt.
+The original independent script can be replaced at the same path by a compatible build.
+Corresponding source for the exact distributed NPM build:
+https://github.com/rism-digital/verovio/tree/8c9036d846d61f45785e3b4cf872cabe76e138bf
+https://codeload.github.com/rism-digital/verovio/tar.gz/8c9036d846d61f45785e3b4cf872cabe76e138bf
+
+Salamander Grand Piano V3 — recorded and developed by Alexander Holm (Yamaha C5).
+Samples are licensed CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+Original release: https://archive.org/details/SalamanderGrandPianoV3
+Sample documentation: https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#SalamanderGrandPiano
+This application bundles an adapted selection of the recorded samples, not the original sample collection.
+The sample license is distinct from rights in imported compositions, lyrics, and scores.
+

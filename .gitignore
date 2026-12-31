@@ -1,0 +1,15 @@
+lib/verovio-toolkit-wasm.js
+*.mid
+*.midi
+*.mscz
+*.mscx
+*.xml
+*.zip
+*.mp3
+*.wav
+*.log
+.env*
+__pycache__/
+.venv/
+private/
+.DS_Store
