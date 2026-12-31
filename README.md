@@ -52,9 +52,3 @@ python source/qa/browser.py
 ```
 
 Node 测试覆盖设备切换、和弦、节奏和循环。浏览器测试使用 Playwright、本机 Chrome 和模拟 MIDI，覆盖两种启动方式及文件导入。实体电钢琴和驱动延迟尚未验证。
-
-## 开发与许可
-
-项目使用 Dot 辅助开发。公开版基于 V3 接琴版，使用 Codex 整理示例、测试和文档。
-
-钢琴采样来自 Alexander Holm 的 Salamander Grand Piano V3，按 [CC BY 3.0](licenses/CC-BY-3.0.txt) 使用，详见[录音署名](licenses/PIANO-ATTRIBUTION.txt)和[采样清单](licenses/sample-manifest.json)。Verovio 单独安装，许可及源码见[第三方声明](licenses/THIRD-PARTY.txt)。采样许可不涵盖导入的曲谱。项目自有代码暂未授予开源许可。
